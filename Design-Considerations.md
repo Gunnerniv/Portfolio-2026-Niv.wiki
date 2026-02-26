@@ -23,19 +23,21 @@ Employer, Clients & University's
 
 ## Implications
 
-### Aesthetics
->Aesthetics is about...
+Possible consequences 
 
+### Aesthetics
+
+>Aesthetics is about ensuring your outcome looks and feels good.
 >I will address this by...
 
 ### Functionality
->Functionality is about...
 
+>Functionality is about ensuring your outcome works as intended.
 >I will address this by...
 
 ### Usability
->Usability is about...
 
+>Usability is about ensuring your outcome is easy to use.
 >I will address this by...
 
 
